@@ -368,5 +368,15 @@ DLLs:
 
 ## License
 
-Wine is licensed under the GNU Lesser General Public License (LGPL).
-See https://www.winehq.org/ for details.
+This project is licensed under the **GNU Lesser General Public License,
+version 2.1 or (at your option) any later version** (LGPL-2.1-or-later), the
+same license as Wine. The full text is in [LICENSE](LICENSE).
+
+- The build scripts, patchers, compatibility shims, tools and tests in this
+  repository are Copyright (c) 2026 startergo.
+- The DLLs this project builds are derived from Wine and remain under Wine's
+  LGPL-2.1-or-later; Wine's code is Copyright (c) the Wine project authors
+  (see https://www.winehq.org/). Everything needed to rebuild them from
+  pristine Wine sources is in this repository, so the complete corresponding
+  source of every DLL it produces is available.
+- `wine9x-support` (git submodule) is a separate project under its own license.
